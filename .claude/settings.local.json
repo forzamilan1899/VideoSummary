@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "mcp__mcpServers__sequentialthinking",
+      "Bash(ls:*)",
+      "Bash(python test_code.py:*)",
+      "Bash(PROJECT_TREE.txt:*)",
+      "Bash(python:*)",
+      "Bash(powershell -Command \"[Console]::OutputEncoding.EncodingName\")",
+      "Bash(powershell -Command:*)",
+      "Bash(xxd:*)",
+      "Bash(python3:*)",
+      "Bash(del \"\\\\?\\\\E:\\\\code\\\\VideoSummary\\\\nul\")",
+      "Bash(git add:*)"
+    ]
+  }
+}

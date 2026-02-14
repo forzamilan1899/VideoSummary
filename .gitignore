@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# 工作目录
+workspace/
+output/
+*.mp4
+*.mp3
+*.wav
+
+# 日志
+*.log
+
+# 配置（用户自定义）
+config.local.yaml
+cookies.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+nul
+con
+prn
+aux
+com[1-9]
+lpt[1-9]

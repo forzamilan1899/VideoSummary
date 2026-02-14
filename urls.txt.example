@@ -1,0 +1,11 @@
+# 示例 URL 列表
+# 每行一个 URL，支持 YouTube 和 B站
+# 以 # 开头的行会被忽略
+
+# YouTube 示例
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+
+# B站示例
+# https://www.bilibili.com/video/BV1xx411c7mD
+
+# 添加你的视频 URL：

@@ -1,0 +1,16 @@
+# VideoSummary 依赖包
+# 核心功能
+faster-whisper==1.0.0      # GPU 加速语音识别
+yt-dlp==2024.1.0           # YouTube/B站视频下载
+ffmpeg-python==0.2.0       # 音频提取
+
+# 命令行界面
+rich==13.7.0               # 命令行美化和进度条
+click==8.1.7               # 命令行参数解析
+
+# 配置管理
+pydantic==2.5.0            # 配置验证
+pyyaml==6.0.1              # YAML 配置文件解析
+
+# 工具库
+pathlib                    # 路径处理（标准库）

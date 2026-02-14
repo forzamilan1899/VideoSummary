@@ -1,0 +1,32 @@
+# VideoSummary 配置文件
+
+# 工作目录
+workspace: ./workspace
+download_dir: ./workspace/downloads
+audio_dir: ./workspace/audio
+output_dir: ./output
+
+# Whisper 配置
+whisper:
+  model: large-v3          # tiny/base/small/medium/large-v3
+  device: cuda             # cuda/cpu
+  compute_type: float16    # float16/int8
+  vad_filter: true         # 启用语音活动检测
+  language: zh             # 语言提示（zh/en/auto）
+
+# 下载配置
+download:
+  max_retries: 3
+  timeout: 300
+  format: bestvideo+bestaudio
+
+# 输出配置
+output:
+  formats: [txt, json]
+  encoding: utf-8
+
+# 清理策略
+cleanup:
+  delete_video: true       # 处理完删除视频
+  delete_audio: true       # 处理完删除音频
+  keep_output: true        # 保留输出文件
